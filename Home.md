@@ -1,5 +1,5 @@
 Welcome to the Fitnect wiki!
 
                      ##  FITNECT
-### Get professional workout advice anytime, anywhere
+Get professional workout advice anytime, anywhere
 
