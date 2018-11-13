@@ -1,4 +1,7 @@
 Welcome to the Fitnect wiki!<br/><br/>
+Team Members:<br/>
+(218) Ashrith Sheshan, Ziyue Hu<br/>
+(118) Chao Huang, Daniel Armando Qurioz
 
 ## FITNECT
 
